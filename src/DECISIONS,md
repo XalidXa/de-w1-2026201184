@@ -1,0 +1,16 @@
+# Qərar jurnalı
+
+## Qərar 1: Vergüllü məbləğləri düzəltdim, atmadım
+- **Seçdim:** `,` → `.` əvəzləməsi.
+- **Rədd etdim:** o sətirləri atmaq.
+- **Niyə:** mənim datamda ___ sətir (cəmin ___ %-i) itərdi və üç üsulun nəticəsi müəllimin ID ilə yoxlamasından fərqlənərdi.
+
+## Qərar 2: Amount sütununu VARCHAR kimi oxudum (pandas dtype=str, DuckDB types=VARCHAR)
+- **Seçdim:** əvvəl mətn, sonra təmizləyib DOUBLE.
+- **Rədd etdim:** avtomatik tip təxmini.
+- **Niyə:** ___ sətirdə `12,34` var, təxmin ya xəta verir, ya da səhv tip seçir. (DESCRIBE nəticəm: ___)
+
+## Qərar 3: pandas üçün chunksize=100 000
+- **Seçdim:** 100 000.
+- **Rədd etdim:** bütün faylı birdən oxumaq (read_csv chunksiz).
+- **Niyə:** mənim faylım ___ MB, ___ sətir; chunk ilə peak yaddaş ___ MB qaldı.
